@@ -1,0 +1,12 @@
+------ Practica 2 ------
+nmcli connection show
+nmcli connection modify ens33 ipv4.method auto
+nmcli connection up ens33
+nmcli connection modify ens33 ipv4.method manual ipv4.addresses 192.168.10.5/24 ipv4.gateway 192.168.10.1 ipv4.dns "8.8.8.8 8.8.4.4"
+nmcli connection up ens33
+nmtui
+ls /etc/NetworkManager/system-connections/
+sudo su
+vi /etc/NetworkManager/system-connections/ens33.nmconnection
+nmcli connection reload
+nmcli connection up ens33

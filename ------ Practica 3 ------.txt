@@ -1,0 +1,12 @@
+------ Practica 3 ------ 
+Comandos
+useradd ashley
+usermod -aG wheel ashley
+getent group wheel
+groupadd guest
+useradd alex
+usermod -aG guest alex
+getent group guest
+userdel alex
+userdel -r alex
+groupdel guest
